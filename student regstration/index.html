@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Haramaya University - Student Portal</title>
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <div class="brand">
+                <img src="photo_2025-12-04_08-04-08.jpg" alt="Haramaya University Logo" class="logo">
+                <div>
+                    <h1 class="site-title">Haramaya University</h1>
+                    <div class="site-subtitle">Student Portal System</div>
+                </div>
+            </div>
+
+            <nav class="main-nav">
+                <a href="index.html"><i class="fa-solid fa-house"></i> Home</a>
+                <a href="about.html"><i class="fa-solid fa-info-circle"></i> About</a>
+                <a href="contact.html"><i class="fa-solid fa-envelope"></i> Contact</a>
+                <a href="admin-login.html" class="admin-link"><i class="fa-solid fa-user-shield"></i> Admin Login</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="app" class="container main-app">
+
+        <section class="hero">
+            <h2><i class="fa-solid fa-graduation-cap"></i> Welcome to Haramaya University</h2>
+            <p>Your gateway to academic excellence and future success.</p>
+            <div class="hero-actions">
+                <button id="go-login" class="btn"><i class="fa-solid fa-right-to-bracket"></i> Student Sign In</button>
+                <button id="go-register" class="btn btn-outline"><i class="fa-solid fa-user-plus"></i> New Student? Register</button>
+            </div>
+        </section>
+
+        <section id="auth-area" class="hidden"></section>
+
+        <section class="why-hu" style="margin-top:2rem;">
+            <h2><i class="fa-solid fa-star"></i> Why Choose Haramaya University?</h2>
+
+            <div class="why-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;margin-top:1rem;">
+                
+                <div class="why-card">
+                    <h3><i class="fa-solid fa-book-open"></i> Quality Education</h3>
+                    <p>Our programs follow international standards to ensure students receive top-quality education and practical skills.</p>
+                </div>
+
+                <div class="why-card">
+                    <h3><i class="fa-solid fa-chalkboard-teacher"></i> Experienced Faculty</h3>
+                    <p>Learn from highly qualified professors and industry experts dedicated to excellence.</p>
+                </div>
+
+                <div class="why-card">
+                    <h3><i class="fa-solid fa-building-columns"></i> Modern Facilities</h3>
+                    <p>We provide well-equipped labs, libraries, and digital resources for enhanced learning.</p>
+                </div>
+
+                <div class="why-card">
+                    <h3><i class="fa-solid fa-users"></i> Vibrant Campus Life</h3>
+                    <p>Participate in activities that promote personal growth, networking, and leadership.</p>
+                </div>
+
+                <div class="why-card">
+                    <h3><i class="fa-solid fa-globe"></i> Global Opportunities</h3>
+                    <p>International partnerships offer exchange programs and global experience.</p>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <small>© Haramaya University — Student Portal</small>
+        </div>
+    </footer>
+
+    <!-- FIXED: load only main.js as module -->
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>
